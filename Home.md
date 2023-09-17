@@ -17,7 +17,7 @@ After you have downloaded the application, run it for the first time. Your initi
 
 ![Dashboard](https://github.com/curvedspace/Permastead/blob/main/Docs/screenshot3.png)
 
-Next, add some plant locations. These can be garden beds, rows, guilds, or even pots if you want that level of detail. Next up, take a look at the default plant list and see if there is anything you'd like to add. You can see the default plant list by double-clicking on "Plants" in the browser. After adding any plants missing, you can now add your plantings - these are the actual instances of plants. They have a location, plant and seed packet as properties. You're off and running!
+Next, add some plant locations. These can be garden beds, rows, guilds, or even pots if you want that level of detail. Next up, take a look at the default plant list and see if there is anything you'd like to add. You can see the default plant list by double-clicking on "Plants" in the browser. After adding any plants missing, you can now add your plantings - these are the actual instances of plants. They have a location, plant and seed packet as properties. You're off and running! If you're not ready to start planting, that's OK too, just click the eye icon to start making observations about your property or the shovel icon to start making TODOs. 
 
 There are a number of views in the application, they are listed and described below:
 
