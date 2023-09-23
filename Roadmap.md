@@ -7,3 +7,4 @@ Potential new features:
 * Recipes
 * Calendar view
 * Weather view with details
+* Reports generation with PDF export
