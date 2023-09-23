@@ -7,6 +7,8 @@ Clone the project in either Visual Studio 2022 or Rider for Windows, or Rider on
 - For Users:
 Download the latest [release](https://github.com/curvedspace/Permastead/tags) - binaries are available for Windows, Mac and Linux.
 
+[Roadmap](https://github.com/curvedspace/Permastead/wiki/Roadmap)
+
 # Why Permastead? 
 It can be used in a few ways. From my point of view, there are a few ways a homesteader could use the application. One would be to track your observations and actions on your property (another way to express that would be a journal/TODO list). A second way that could be used alone or in conjunction with the first is tracking your plantings and seeds. The seeds are attached to a planting, and you can record observations on plants as well as see when their projected harvest date would be. This has been my experience in using the application in 2023 for my own property. I like the workflow of doing some work outside, then later updating things with the application inside (marking TODOs as complete, entering my observations for the day (ex: "the basil has taken off and should be trimmed", "the dandelions are in bloom" or "I saw a toad and a snake near the pond").
 
