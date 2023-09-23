@@ -5,3 +5,5 @@ Potential new features:
 * Inventory management
 * Fermentation tracking
 * Recipes
+* Calendar view
+* Weather view with details
