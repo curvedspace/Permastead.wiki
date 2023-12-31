@@ -15,7 +15,7 @@ It can be used in a few ways. From my point of view, there are a few ways a home
 As far as the problems it solves, I would say it helps you not forget things, like where you planted your sage seeds, or when the rhubarb should be harvested. It also allows you to look back on mistakes you made, or things you did in previous growing years. You can add an annual event like "Currants starting to flower" and have them pop up on your Dashboard view next year at the same time. As such, you build up a history of the property and this would be very useful to pass down to children or another steward of the property. So I see it solving some short and some longer term issues.  Most of the software used in permaculture that I have seen focuses on the land itself (mapping, contours, plotting, etc). Permastead takes a different path and focuses more on the administrative side of running a homestead. 
 
 # Introduction
-After you have downloaded the application, run it for the first time. Your initial database will be created for you and you will be viewing the Dashboard view. From here, trying clicking the Greenhouse icon to bring you to that view - this is where you will start documenting your property. To get started, grab your seed collection and add the vendors.
+After you have downloaded the application, run it for the first time. Your initial database will be created for you and you will be viewing the Home view. From here, trying clicking the Planting icon to bring you to that view - this is where you will start documenting your property. To get started, grab your seed collection and add the vendors.
 
 ![Dashboard](https://github.com/curvedspace/Permastead/blob/main/Docs/screenshot3.png)
 
