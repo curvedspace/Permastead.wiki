@@ -2,7 +2,7 @@ Welcome to the Permastead wiki!
 
 Getting Started:
 - For Developers:
-Clone the project in either Visual Studio 2022 or Rider for Windows, or Rider on Mac/Linux. When you run the project for the first time, it will create an initial SQLite database in your home folder (.config/Permastead/permastead.db).
+Clone the project in either Visual Studio or Rider for Windows, or Rider on Mac/Linux. When you run the project for the first time, it will create an initial SQLite database in your home folder (.config/Permastead/permastead.db).
 
 - For Users:
 Download the latest [release](https://github.com/curvedspace/Permastead/tags) - binaries are available for Windows, Mac and Linux.
