@@ -7,5 +7,3 @@ Potential new features:
 
 * Calendar view
 * Reports generation with PDF export
-* Garden planner
-* Alerts view
