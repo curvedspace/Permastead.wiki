@@ -45,6 +45,8 @@ Events are recurring things and can be created to also trigger actions if you li
 # Procedures
 
 # Plants
+<img alt="Screenshot_2026-09-16_11-10-20" src="https://github.com/user-attachments/assets/79cc8298-06da-4f5d-85cb-de9d3b91df69" />
+
 
 # Starters
 
