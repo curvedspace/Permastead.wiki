@@ -32,8 +32,8 @@ Shows an inspirational daily quote along with any upcoming ToDos or events. Also
 # Dashboard
 # Cycles
 # Finder
+<img alt="Screenshot_2026-09-16_11-19-20" src="https://github.com/user-attachments/assets/3ede5ea5-7444-4272-930c-5fdebe87ba52" />
 
-<img alt="Screenshot_2026-09-16_11-17-31" src="https://github.com/user-attachments/assets/c629422c-011a-4933-8a64-247c510ab993" />
 
 
 # Observations
