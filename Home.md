@@ -45,6 +45,9 @@ Events are recurring things and can be created to also trigger actions if you li
 # Procedures
 
 # Plants
+
+This view acts as a plant database as well as a Materia Medica if you are into herbalism. The database comes with many plants included but you can easily add your own as well. Pictures of plants can be added by right-clicking on the image box and selecting "Add Image".
+
 <img alt="Screenshot_2026-09-16_11-10-20" src="https://github.com/user-attachments/assets/79cc8298-06da-4f5d-85cb-de9d3b91df69" />
 
 
