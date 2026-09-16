@@ -63,6 +63,9 @@ Events are recurring things and can be created to also trigger actions if you li
 # People
 
 # Weather
+<img width="2442" height="1452" alt="weather_screenshot" src="https://github.com/user-attachments/assets/daf98d9a-c4cc-4529-8ab6-6481aabbd7b0" />
+
+
 
 # Alerts
 
