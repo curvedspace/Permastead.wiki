@@ -28,6 +28,11 @@ Shows an inspirational daily quote along with any upcoming ToDos or events. Also
 
 ![Dashboard](https://github.com/curvedspace/Permastead/blob/main/Docs/screenshot1.png)
 
+# Home
+# Dashboard
+# Cycles
+# Finder
+
 # Observations
 This view lets you keep a journal related of what you see on and around your property. For example, you could document things like the wildlife you see or note places where water pools. These observations could then be reviewed over time.
 
