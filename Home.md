@@ -80,5 +80,7 @@ This view shows all your seeds, cuttings and other start types. It helps keep tr
 
 
 # Alerts
+<img alt="Screenshot_2026-09-16_11-26-57" src="https://github.com/user-attachments/assets/83117701-67b7-4d61-bdd7-a65fd97b5120" />
+
 
 # Settings
