@@ -42,3 +42,28 @@ The Actions view is essentially a ToDo list that lets you know what you need to 
 # Events
 Events are recurring things and can be created to also trigger actions if you like. For example, an event could be created for your partner’s birthday with a yearly cycle. As the event gets close, an action is generated telling you to get a gift before the date. This can also be used to track phenology events like when certain plants bloom in your area.
 
+# Procedures
+
+# Plants
+
+# Starters
+
+# Planner
+
+# Plantings
+
+# Animals
+
+# Harvests
+
+# Preservations
+
+# Inventory
+
+# People
+
+# Weather
+
+# Alerts
+
+# Settings
