@@ -32,6 +32,8 @@ Shows an inspirational daily quote along with any upcoming ToDos or events. Also
 # Dashboard
 # Cycles
 # Finder
+This view offers a way to search across all your data for key words. Results can be drilled into by double-clicking. Useful for finding something you can't remember where (or if) you documented it.
+
 <img alt="Screenshot_2026-09-16_11-19-20" src="https://github.com/user-attachments/assets/3ede5ea5-7444-4272-930c-5fdebe87ba52" />
 
 
