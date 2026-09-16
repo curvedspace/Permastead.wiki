@@ -33,6 +33,9 @@ Shows an inspirational daily quote along with any upcoming ToDos or events. Also
 # Cycles
 # Finder
 
+<img alt="Screenshot_2026-09-16_11-17-31" src="https://github.com/user-attachments/assets/c629422c-011a-4933-8a64-247c510ab993" />
+
+
 # Observations
 This view lets you keep a journal related of what you see on and around your property. For example, you could document things like the wildlife you see or note places where water pools. These observations could then be reviewed over time.
 
