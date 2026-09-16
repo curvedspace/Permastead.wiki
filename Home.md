@@ -5,7 +5,7 @@ Getting Started:
 Clone the project in either Visual Studio or Rider for Windows, or Rider on Mac/Linux. When you run the project for the first time, it will create an initial SQLite database in your home folder (.config/Permastead/permastead.db).
 
 - For Users:
-Download the latest [release](https://github.com/curvedspace/Permastead/tags) - binaries are available for Windows, Mac and Linux.
+Download the latest [release](https://github.com/curvedspace/Permastead/tags) - binaries are available for Windows and Linux. If anyone has a Mac and could help with creating a binary, please reach out.
 
 [Roadmap](https://github.com/curvedspace/Permastead/wiki/Roadmap)
 
@@ -42,7 +42,7 @@ This view offers a way to search across all your data for key words. Results can
 This view lets you keep a journal related of what you see on and around your property. For example, you could document things like the wildlife you see or note places where water pools. These observations could then be reviewed over time.
 
 # Actions
-The Actions view is essentially a ToDo list that lets you know what you need to do and when. 
+The Actions view is essentially a TODO list that lets you know what you need to do and when. 
 
 # Events
 Events are recurring things and can be created to also trigger actions if you like. For example, an event could be created for your partner’s birthday with a yearly cycle. As the event gets close, an action is generated telling you to get a gift before the date. This can also be used to track phenology events like when certain plants bloom in your area.
@@ -57,6 +57,8 @@ This view acts as a plant database as well as a Materia Medica if you are into h
 
 
 # Starters
+This view shows all your seeds, cuttings and other start types. It helps keep track of what you can plant, and also can assist in keeping track of plant breeding projects (each generation can be documented separately, but all roll up under one plant). 
+
 
 # Planner
 
