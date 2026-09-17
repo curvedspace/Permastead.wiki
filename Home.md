@@ -66,7 +66,7 @@ This view shows all your seeds, cuttings and other start types. It helps keep tr
 
 
 # Planner
-The Planner view allows you to set up your garden plan ahead of time. You select the plant, the starter material, the location and enter them into the staging area. This lets you see everything ahead of time. Then one the planting is done, you can mark them as planted and they will show up in the list of plantings.
+The Planner view allows you to set up your garden plan ahead of time. You select the plant, the starter material, the location and enter them into the staging area. This lets you see everything planned out ahead of time. Then once the planting is done, you can mark them as planted and they will show up in the list of plantings.
 
 <img alt="Screenshot_2026-09-16_11-37-03" src="https://github.com/user-attachments/assets/285415d4-acb0-4c7f-b4ab-7070b9f4c807" />
 
