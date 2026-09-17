@@ -28,12 +28,13 @@ Shows an inspirational daily quote along with any upcoming ToDos or events. Also
 
 ![Dashboard](https://github.com/curvedspace/Permastead/blob/main/Docs/screenshot1.png)
 
-# Home
 # Dashboard
 <img alt="Screenshot_2026-09-16_11-34-42" src="https://github.com/user-attachments/assets/ae6d745e-1ecd-4a47-a0c7-ab87003b17d6" />
 
 
 # Cycles
+The Cycles view presents events in time cycles, mimicking nature. The closest three events in different categories are shown, indicating how long until the event takes place. 
+
 # Finder
 This view offers a way to search across all your data for key words. Results can be drilled into by double-clicking. Useful for finding something you can't remember where (or if) you documented it.
 
@@ -51,6 +52,7 @@ The Actions view is essentially a TODO list that lets you know what you need to 
 Events are recurring things and can be created to also trigger actions if you like. For example, an event could be created for your partner’s birthday with a yearly cycle. As the event gets close, an action is generated telling you to get a gift before the date. This can also be used to track phenology events like when certain plants bloom in your area.
 
 # Procedures
+This view allows you to store text documents like recipes, operating procedures, etc.
 
 # Plants
 
@@ -70,16 +72,22 @@ The Planner view allows you to set up your garden plan ahead of time. You select
 
 
 # Plantings
+This view is a workhorse for most users - it shows what you have planted when and where. It allows you easily mark operations on the plants as well like harvesting and seed saving.
 
 # Animals
+This view allows you to track your livestock and/or pets. You can write observations on them as well. This is handy to keep track of vet visits or even funny moments.
 
 # Harvests
+This one is for tracking your harvests if you choose to do so. From here you can also easily create preservation records if you are preserving your harvest.
 
 # Preservations
+Useful for tracking your freezing, fermenting, canning, etc. You can also use this view for medicine creation like tinctures or salves.
 
 # Inventory
+An inventory of all that you own. Handy for keeping track of things and where you put them.
 
 # People
+A contact database for people.
 
 # Weather
 <img alt="weather_screenshot" src="https://github.com/user-attachments/assets/daf98d9a-c4cc-4529-8ab6-6481aabbd7b0" />
@@ -87,7 +95,9 @@ The Planner view allows you to set up your garden plan ahead of time. You select
 
 
 # Alerts
+For important events or audit log type records.
 <img alt="Screenshot_2026-09-16_11-26-57" src="https://github.com/user-attachments/assets/83117701-67b7-4d61-bdd7-a65fd97b5120" />
 
 
 # Settings
+Shows your preference settings, also allows you to import a picture of your property or a permaculture base map.
