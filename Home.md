@@ -64,6 +64,8 @@ This view acts as a plant database as well as a Materia Medica if you are into h
 # Starters
 This view shows all your seeds, cuttings and other start types. It helps keep track of what you can plant, and also can assist in keeping track of plant breeding projects (each generation can be documented separately, but all roll up under one plant). 
 
+<img alt="Screenshot_2026-09-29_14-52-04" src="https://github.com/user-attachments/assets/c400d4b0-6ed8-4789-b6f4-d429205a4854" />
+
 
 # Planner
 The Planner view allows you to set up your garden plan ahead of time. You select the plant, the starter material, the location and enter them into the staging area. This lets you see everything planned out ahead of time. Then once the planting is done, you can mark them as planted and they will show up in the list of plantings.
